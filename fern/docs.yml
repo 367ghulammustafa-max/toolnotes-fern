@@ -22,6 +22,11 @@ navigation:
             path: docs/pages/welcome.mdx
             icon: fa-duotone fa-house
 
+      - section: "Guides"
+        contents:
+          - page: "Free Digital Marketing Tools"
+            path: "docs\/pages\/guides\/free-digital-marketing-tools-66.mdx"
+            slug: "free-digital-marketing-tools-66"
 colors:
   accent-primary:
     light: "#0f766e"
