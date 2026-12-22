@@ -27,6 +27,11 @@ navigation:
           - page: "Free Digital Marketing Tools"
             path: "docs\/pages\/guides\/free-digital-marketing-tools-66.mdx"
             slug: "free-digital-marketing-tools-66"
+      - section: "Guides"
+        contents:
+          - page: "Magento Search Problems That Cost You Sales"
+            path: "docs\/pages\/guides\/magento-search-problems-that-cost-you-sales-92.mdx"
+            slug: "magento-search-problems-that-cost-you-sales-92"
 colors:
   accent-primary:
     light: "#0f766e"
