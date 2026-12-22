@@ -36,7 +36,7 @@ logo:
   light: docs/assets/logo-light.svg
   dark: docs/assets/logo-dark.svg
 
-favicon: docs/assets/favicon.ico
+favicon: docs/assets/favicon.svg
 
 css:
   - styles.css
