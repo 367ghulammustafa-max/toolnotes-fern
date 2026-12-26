@@ -32,6 +32,11 @@ navigation:
           - page: "Magento Search Problems That Cost You Sales"
             path: "docs\/pages\/guides\/magento-search-problems-that-cost-you-sales-92.mdx"
             slug: "magento-search-problems-that-cost-you-sales-92"
+      - section: "Guides"
+        contents:
+          - page: "Best Dermatologist in Islamabad for Pigmentation and Melasma"
+            path: "docs\/pages\/guides\/best-dermatologist-in-islamabad-for-pigmentation-and-melasma-177.mdx"
+            slug: "best-dermatologist-in-islamabad-for-pigmentation-and-melasma-177"
 colors:
   accent-primary:
     light: "#0f766e"
